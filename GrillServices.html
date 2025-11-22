@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grill Restaurant</title>
+  <style>
+   
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: url("lamp1.jpg") no-repeat center center/cover; 
+      color: white;
+      line-height: 1.6;
+      scroll-behavior: smooth; 
+      width: 100%;
+      height: 100vh;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 10vh;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: orange;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 20px 40px;
+      background: rgba(0, 0, 0, 0.5); 
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: yellow;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: orange;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    #home {
+        width: 100%;
+        height: 100vh;
+        overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    
+    <h1>Grill Restaurant</h1>
+    
+    <nav>
+      <a href="GrillRestaurant.html">Home</a>
+      <a href="GrillAbout.html">About</a>
+      <a href="GrillServices.html">Services</a>
+      <a href="GrillContant.html">Contact</a>
+    </nav>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li><b>Dine-in:</b> Comfortable seating and a full menu served all day.</li>
+      <li><b>Takeaway:</b> Quick pickup service for your convenience.</li>
+      <li><b>Home Delivery:</b> Available within 5 km radius.</li>
+      <li><b>Catering:</b> Custom menus for events and office lunches.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Grill Restaurant. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
